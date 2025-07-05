@@ -1,15 +1,13 @@
-## 🎒 HELP
-
-
+## Usage
 Usage: `todo [global options] <command> [command options]`
   A simple CLI todo application.
 
-**Global Options**:
+## Global Options:
 
   `--db-path`     Custom path and name for the database file (e.g., /path/to/my/todo.db)
 
-**Commands:**
-
+## Commands:
+### Add
   `add`  Add a new todo task.
   
     -t, --title Title of the task (required)
@@ -26,13 +24,14 @@ Usage: `todo [global options] <command> [command options]`
     -ew, --end-waiting  End date of waiting period (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.
     -st, --status       Initial status of the task (pending, completed, cancelled, waiting) (default: pending)
 
-
+### Delete
   `del`   Delete a task by ID.
   
     --ids       Comma-separated IDs or ID ranges of tasks to delete (e.g., '1,2,3-5,10')
     -i, --id    ID of a single task to delete (use -ids for multiple or ranges)
     -C, --complete      Mark task as completed instead of deleting (for recurring tasks)
 
+### Update
   `update`        Update an existing task.
   
     --ids       Comma-separated IDs or ID ranges of tasks to update (e.g., '1,2,3-5,10')
@@ -63,7 +62,7 @@ Usage: `todo [global options] <command> [command options]`
     --clear-r   Clear recurrence
     --clear-wait        Clear waiting period
 
-
+### Notes
   `add-note`      Add a new note to a task.
   
     -i, --task-id       ID of the task to add a note to (required)
@@ -84,7 +83,7 @@ Usage: `todo [global options] <command> [command options]`
     -ti, --task-id      ID of the task whose notes should be deleted
     --all-for-task      Delete all notes associated with the specified task ID
 
-
+### List tasks
   `list`  List tasks.
   
     -p, --project       Filter by project name
@@ -104,8 +103,7 @@ Usage: `todo [global options] <command> [command options]`
     -i, --ids   Comma-separated IDs or ID ranges of tasks to list (e.g., '1,2,3-5,10')
     -S, --search        Search for text in task titles, descriptions and notes (case-insensitive)
 
-
-
+### Holidays
   `holiday`       Manage holidays.
   
     Subcommands for holiday:
@@ -117,6 +115,7 @@ Usage: `todo [global options] <command> [command options]`
           --ids Comma-separated IDs or ID ranges of holidays to delete (e.g., '1,2,3-5,10')
           --all Delete all holidays
 
+### Working hours
   `workhours`     Manage working hours.
   
     Subcommands for workhours:
@@ -132,7 +131,7 @@ Usage: `todo [global options] <command> [command options]`
           --days        Comma-separated day of week numbers or ranges to delete working hours for (e.g., '1,2,3-5')
           --all Delete all working hours
 
-
+### Overviews
   `projects`      List all projects.
 
   `contexts`      List all contexts.
