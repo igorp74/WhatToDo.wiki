@@ -27,9 +27,15 @@ Usage: `todo [global options] <command> [command options]`
 ### Delete
   `del`   Delete a task by ID.
   
-    --ids       Comma-separated IDs or ID ranges of tasks to delete (e.g., '1,2,3-5,10')
-    -i, --id    ID of a single task to delete (use -ids for multiple or ranges)
-    -C, --complete      Mark task as completed instead of deleting (for recurring tasks)
+    --ids          Comma-separated IDs or ID ranges of tasks to delete (e.g., '1,2,3-5,10'). If filters are used, applies to the filtered set.
+    -i, --id       ID of a single task to delete (use -ids for multiple or ranges). If filters are used, applies to the filtered set.
+    -C, --complete Mark task as completed instead of deleting (for recurring tasks)
+    -p, --project  Filter tasks by project name before deletion
+    -c, --context  Filter tasks by context name before deletion
+    -T, --tag      Filter tasks by tag name before deletion
+    -st, --status  Filter tasks by status (pending, completed, cancelled, waiting) before deletion
+    --confirm      Confirm deletion without prompt when using filters
+
 
 ### Update
   `update`        Update an existing task.
@@ -112,8 +118,13 @@ Usage: `todo [global options] <command> [command options]`
           -n, --name    Name of the holiday (required)
       holiday list      List all holidays.
       holiday del       Delete one or more holidays by ID or delete all.
-          --ids Comma-separated IDs or ID ranges of holidays to delete (e.g., '1,2,3-5,10')
-          --all Delete all holidays
+          --ids         Comma-separated IDs or ID ranges of holidays to delete (e.g., '1,2,3-5,10')
+          --all         Delete all holidays
+      holiday update    Update an existing holiday.
+          -i, --id      ID of the holiday to update (required)
+          -d, --date    New date of the holiday (YYYY-MM-DD). Use empty string with flag to clear.
+          -n, --name    New name of the holiday. Use empty string with flag to clear.
+
 
 ### Working hours
   `workhours`     Manage working hours.
