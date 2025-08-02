@@ -27,7 +27,7 @@ Keeps more relevant details about tasks, and hide details like start - end times
 ### Minimal
 this one is suitable for large number of tasks overview, only task titles and projects related
 
-![image](https://github.com/user-attachments/assets/2279fbf5-f1d3-4389-8c15-a199ce77fa2e)
+<img width="914" height="290" alt="image" src="https://github.com/user-attachments/assets/7233cd68-9af1-4a6d-973f-b21be2d9e08b" />
 
 
 ## Durations
