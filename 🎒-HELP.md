@@ -1,10 +1,10 @@
 ## Usage
 Usage: `todo [global options] <command> [command options]`
 
-## Global Options:
+## Global Options
   `--db-path`     Custom path and name for the database file (e.g., `/path/to/my/todo.db`)
 
-## Commands:
+## Commands
 
 <details>
 <summary> Add </summary>
