@@ -40,12 +40,6 @@
 
 
 ### 4. 🚀 Start the application
-> **Linux** environment
-> ```bash
-> ./todo add -t "Test"
-> ```
-
-> **Windows** environment
 > ```bash
 > todo add -t "Test"
 > ```
