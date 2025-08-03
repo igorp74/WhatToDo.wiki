@@ -9,7 +9,7 @@
 > cd ToDo
 > ```
    
-### 2. 🔗 Install dependencies
+### 2. 📦 Install dependencies
 > Make sure Go is installed on your machine, then initialize app 
 > ```bash
 > go mod init todo/app
