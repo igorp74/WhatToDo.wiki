@@ -1,12 +1,12 @@
 ## Adding tasks
 Adding task could be rich as the first entry, but also light, as the others:
 
-![image](https://github.com/user-attachments/assets/0987b2dd-aeca-4e7b-b83e-7fb8bc56106c)
+![image](https://github.com/user-attachments/assets/055b1905-f160-4a18-ba95-d9ff9840d510)
 
 ## Update tasks
 Now, we can start grouping tasks into projects, adding tags, which can be useful for tagging a team, a ticket or whatever key word that has some meaning to you. Also, we can add contexts.
 
-![image](https://github.com/user-attachments/assets/f36f5ef0-664f-4221-a98e-b2b2f056a48e)
+![image](https://github.com/user-attachments/assets/c938f880-8641-4dfc-84b7-a9049afe6c2a)
 
 ## Display formats
 
@@ -14,43 +14,49 @@ OK, tasks can be displayed in 3 format:
 
 ### Default
 
-this format shows all relevant data related to tasks formated to be functional and logical
+this format shows all relevant data related to tasks formatted to be functional and logical
 
-![image](https://github.com/user-attachments/assets/f8a5bfe5-8617-4e0e-b590-588f96d4e214)
+![image](https://github.com/user-attachments/assets/dc77fe17-6d9a-4f83-86c0-d3fc81ca69c9)
 
 ### Compact
 
-Keeps more relevant details about tasks, and hide details like start - end times. For clearer overview, without titles and emojis...
+Keeps more relevant details about tasks, and hide heavy details like start - end times. Best for clear overview.
 
-![image](https://github.com/user-attachments/assets/954ce171-6328-4add-8ac0-0655af542575)
+![image](https://github.com/user-attachments/assets/f54404c6-e471-4635-bbb8-f8366cbf145e)
 
 ### Minimal
-this one is suitable for large number of tasks overview, only task titles and projects related
+This format is suitable for large number of tasks overview, since it is very compact. Also, specifically for tracking duration on tasks.
 
-<img width="914" height="290" alt="image" src="https://github.com/user-attachments/assets/7233cd68-9af1-4a6d-973f-b21be2d9e08b" />
+![image](https://github.com/user-attachments/assets/db55e971-a253-4ff7-b0e3-6789556a1a97)
+
 
 
 ## Durations
 
 With the flag `-D` we can set the due date and with `-s` and `-E` we could add/change start and end times.
 
-![image](https://github.com/user-attachments/assets/9f2ce5f1-42d3-4f17-b3ef-9ffc46e4ebc7)
+![image](https://github.com/user-attachments/assets/0ed6e2f2-dea3-4162-a788-884b5517bf9a)
 
 
-If I want to see all tasks with all statuese, there is `-st` flag for showing the statuses. Default is pending, but we will use all here. Also, I would like to see only tasks 1 and 2:
+If I want to see all tasks with all statuses, there is `-st` flag for showing the statuses. Default is pending, but we will use all here. Also, I would like to see only tasks 1 and 2:
 
-![image](https://github.com/user-attachments/assets/7682842e-b75d-4df1-9c8e-9142c5ab9143)
+![image](https://github.com/user-attachments/assets/f667c06f-598c-407b-a585-355c226a9e7e)
 
 
 But, wait a minute... where is duration in working hours ?
 
 We need to define working hours first. It could be different for every day in the week, including weekends. So it is up to you how you will define it.
 
-![image](https://github.com/user-attachments/assets/d2e0caa2-bb2b-4852-b281-339003347b6d)
+![image](https://github.com/user-attachments/assets/12b4fc1b-7a17-49a9-a1fa-bb530b2098e3)
 
-Once defined, it should be working...
+Once defined, you may check them:
 
-![image](https://github.com/user-attachments/assets/8d0c4ac8-d2bd-41e2-9d7a-50cd06635c32)
+![image](https://github.com/user-attachments/assets/9a918f1f-6fc0-4d90-bb16-ea82bbb9c686)
+
+
+Now it should be working...
+
+![image](https://github.com/user-attachments/assets/ee4f1c50-2d8b-4951-8f08-c997443dcf9c)
 
 
 ### When I need to wait for something or someone...
@@ -58,7 +64,7 @@ Once defined, it should be working...
 What if I have delay in the process ? Let's say I need to wait for someone else to do something before I can continue. Maybe I need to wait for IT department for access to something...
 We can define **start waiting** `-sw` and **end waiting** `-ew` times during the task duration:
 
-![image](https://github.com/user-attachments/assets/a67b3fb9-aee8-488f-8c64-42eaaf7ca950)
+![image](https://github.com/user-attachments/assets/bb34516f-fef3-4cfc-9c7f-983aa5df6a6e)
 
 
 And you may see the different duration now. But working hours are the same. Yes, I want it that way. I might change it later, though.
@@ -69,11 +75,11 @@ Number of notes is unlimited (well, this is not entirely true, since you may hit
 
 Entering notes
 
-![image](https://github.com/user-attachments/assets/4e79f399-01de-4c06-bfb8-30b85c8c1232)
+![image](https://github.com/user-attachments/assets/51363fb6-7123-432a-9046-7208b314afc5)
 
 Notes will not be displayed by default. You need to enter the `-n all` flag for showing all notes, or `-n 2` to show only last 2 notes, for example.
 
-![image](https://github.com/user-attachments/assets/8c203484-d284-4f79-8778-07f58306177b)
+![image](https://github.com/user-attachments/assets/e2a74d65-1157-41d5-9e4f-5af57c820ec7)
 
 
 ## Recurrence
@@ -82,12 +88,19 @@ Recurrence is available with `-r` for  main recurrence type and `-ri` flags for 
 
 In the next example I will show you how to set recurrence on **Task 5** (ID 5) to repeat every 1 week on Monday, Wednesday and Friday.
 
-![image](https://github.com/user-attachments/assets/6407f0b6-acf6-4974-90b3-77bf40e2aa8f)
+![image](https://github.com/user-attachments/assets/57028d3c-ad31-480b-8c33-43759a8ee508)
 
 Once we set original task with recurrence as completed, a new task with the same attributes, but with different ID would be created on the next date per recurrence. If there are due dates or waiting dates, they will be carry-over to be at same relative distance to the new start date as they were to the original date in previous task.
 
-![image](https://github.com/user-attachments/assets/a0965dc5-28c5-4e4f-a3c0-390882b4d839)
+![image](https://github.com/user-attachments/assets/406f49e7-b603-4bba-bc29-70568ab3a0dc)
 
 Notice, that the **task** with recurrence which started on Monday, once completed will create **a new task** on the next day in recurrence interval (Wednesday) and carry-over due date to be on the same relative distance from start date as the original start-due dates.
 
-![image](https://github.com/user-attachments/assets/ace6cdc6-6140-4c3b-842d-de45d03c274e)
+![image](https://github.com/user-attachments/assets/2447597d-c74e-4d42-bb35-beb3c7bfb622)
+
+### 💡 Example
+Want to track how many time you spend on meetings ? Then you could use recurrence for most of your already scheduled meetings and stand-ups, and after the meeting, marked it with -E (end flag), then filter particular project(s) or task(s) and you will get your durations!
+
+
+![image](https://github.com/user-attachments/assets/b06c6e2a-52e5-4158-94e2-29772fd5a3f9)
+
