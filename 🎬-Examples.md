@@ -56,7 +56,7 @@ Once defined, you may check them:
 
 Now it should be working...
 
-![image](https://github.com/user-attachments/assets/ee4f1c50-2d8b-4951-8f08-c997443dcf9c)
+![image](https://github.com/user-attachments/assets/ceb03cb3-0414-4fd8-9a1e-2cc48f0f2710)
 
 
 ### When I need to wait for something or someone...
@@ -64,7 +64,7 @@ Now it should be working...
 What if I have delay in the process ? Let's say I need to wait for someone else to do something before I can continue. Maybe I need to wait for IT department for access to something...
 We can define **start waiting** `-sw` and **end waiting** `-ew` times during the task duration:
 
-![image](https://github.com/user-attachments/assets/bb34516f-fef3-4cfc-9c7f-983aa5df6a6e)
+![image](https://github.com/user-attachments/assets/197c4939-6a14-4de1-a1e3-571a961db51a)
 
 
 And you may see the different duration now. But working hours are the same. Yes, I want it that way. I might change it later, though.
@@ -79,7 +79,7 @@ Entering notes
 
 Notes will not be displayed by default. You need to enter the `-n all` flag for showing all notes, or `-n 2` to show only last 2 notes, for example.
 
-![image](https://github.com/user-attachments/assets/e2a74d65-1157-41d5-9e4f-5af57c820ec7)
+![image](https://github.com/user-attachments/assets/24a53fef-dcbb-42fc-bcd0-423e9213abf5)
 
 
 ## Recurrence
@@ -88,7 +88,7 @@ Recurrence is available with `-r` for  main recurrence type and `-ri` flags for 
 
 In the next example I will show you how to set recurrence on **Task 5** (ID 5) to repeat every 1 week on Monday, Wednesday and Friday.
 
-![image](https://github.com/user-attachments/assets/57028d3c-ad31-480b-8c33-43759a8ee508)
+![image](https://github.com/user-attachments/assets/7d63d477-6781-4c97-9ea1-2af3347882cb)
 
 Once we set original task with recurrence as completed, a new task with the same attributes, but with different ID would be created on the next date per recurrence. If there are due dates or waiting dates, they will be carry-over to be at same relative distance to the new start date as they were to the original date in previous task.
 
