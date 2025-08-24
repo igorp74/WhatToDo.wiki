@@ -35,14 +35,14 @@ Usage: `todo [global options] <command> [command options]`
 
 |Short|Long|Description|
 |:--:|:--|:--|
-||--ids|Comma-separated IDs or ID ranges of tasks to delete (e.g., '1,2,3-5,10'). If filters are used, applies to the filtered set.|
+|-I|--ids|Comma-separated IDs or ID ranges of tasks to delete (e.g., '1,2,3-5,10'). If filters are used, applies to the filtered set.|
 |-i| --id|ID of a single task to delete (use -ids for multiple or ranges). If filters are used, applies to the filtered set.|
 |-C| --complete|Mark task as completed instead of deleting (for recurring tasks)|
 |-p| --project|Filter tasks by project name before deletion|
 |-c| --context|Filter tasks by context name before deletion|
 |-T| --tag|Filter tasks by tag name before deletion|
 |-st| --status|Filter tasks by status (pending, completed, cancelled, waiting) before deletion|
-| |--confirm|Confirm deletion without prompt when using filters|  
+|-x|--confirm|Confirm deletion without prompt when using filters|  
 </details>
 
 <details>
@@ -52,7 +52,7 @@ Usage: `todo [global options] <command> [command options]`
 
 |Short|Long|Description|
 |:--:|:--|:--|
-||--ids|Comma-separated IDs or ID ranges of tasks to update (e.g., '1,2,3-5,10')|
+|-I|--ids|Comma-separated IDs or ID ranges of tasks to update (e.g., '1,2,3-5,10')|
 |-i|--id|ID of a single task to update (use -ids for multiple or ranges)|
 |-t|--title|New title of the task|
 |-d|--description|New description of the task|
@@ -71,14 +71,14 @@ Usage: `todo [global options] <command> [command options]`
 |-rc|--remove-contexts|Comma-separated list of contexts to remove (e.g., 'old_context'). Will remove from existing.|
 |-at|--add-tags|Comma-separated list of tags to add (e.g., 'new_feature,high_priority'). Will append to existing.|
 |-rt|--remove-tags|Comma-separated list of tags to remove (e.g., 'bug_fix'). Will remove from existing.|
-||--clear-p|Clear project association|
-||--clear-c|Clear all context associations|
-||--clear-T|Clear all tag associations|
-||--clear-s|Clear start date|
-||--clear-D|Clear due date|
-||--clear-E|Clear end date|
-||--clear-r|Clear recurrence|
-||--clear-wait|Clear waiting period|
+|-cp|--clear-p|Clear project association|
+|-cc|--clear-c|Clear all context associations|
+|-cT|--clear-T|Clear all tag associations|
+|-cs|--clear-s|Clear start date|
+|-cD|--clear-D|Clear due date|
+|-cE|--clear-E|Clear end date|
+|-cr|--clear-r|Clear recurrence|
+|-cw|--clear-wait|Clear waiting period|
 </details>
 
 <details>
@@ -104,10 +104,10 @@ Usage: `todo [global options] <command> [command options]`
 
 |Short|Long|Description|
 |:--:|:--|:--|  
-||--ids|Comma-separated IDs or ID ranges of notes to delete (e.g., '1,2,3-5,10')|
-||--all|Delete all notes|
+|-I|--ids|Comma-separated IDs or ID ranges of notes to delete (e.g., '1,2,3-5,10')|
+|-a|--all|Delete all notes|
 |-ti|--task-id|ID of the task whose notes should be deleted|
-||--all-for-task|Delete all notes associated with the specified task ID|
+|-ai|--all-for-task|Delete all notes associated with the specified task ID|
 
 </details>
 
@@ -118,18 +118,21 @@ Usage: `todo [global options] <command> [command options]`
 
 |Short|Long|Description|
 |:--:|:--|:--|
-|-p,|--project|Filter by project name|
-|-c,|--context|Filter by context name|
-|-T,|--tag|Filter by tag name|
+|-p,|--project|Filter by project names (comma-separated)|
+|-xp,|--project|Exclude tasks by project names (comma-separated)|
+|-c,|--context|Filter by context names (comma-separated)|
+|-xc,|--context|Exclude tasks by context names (comma-separated)|
+|-T,|--tag|Filter by tag names (comma-separated)|
+|-xT,|--tag|Exclude tasks by tag names (comma-separated)|
 |-st|--status|Filter by status (pending, completed, cancelled, waiting, all) (default: pending)|
-||--start-before|Filter by start date before (YYYY-MM-DD HH:MM:SS)|
-||--start-after|Filter by start date after (YYYY-MM-DD HH:MM:SS)|
-||--due-before|Filter by due date before (YYYY-MM-DD HH:MM:SS)|
-||--due-after|Filter by due date after (YYYY-MM-DD HH:MM:SS)|
-||--end-before|Filter by end date before (YYYY-MM-DD HH:MM:SS)|
-||--end-after|Filter by end date after (YYYY-MM-DD HH:MM:SS)|
-||--sort-by|Sort by field (id, title, start_date, due_date, status, project, end_date) (default: due_date)|
-||--order|Sort order (asc, desc) (default: asc)|
+|-sb|--start-before|Filter by start date before (YYYY-MM-DD HH:MM:SS)|
+|-sa|--start-after|Filter by start date after (YYYY-MM-DD HH:MM:SS)|
+|-db|--due-before|Filter by due date before (YYYY-MM-DD HH:MM:SS)|
+|-da|--due-after|Filter by due date after (YYYY-MM-DD HH:MM:SS)|
+|-eb|--end-before|Filter by end date before (YYYY-MM-DD HH:MM:SS)|
+|-ea|--end-after|Filter by end date after (YYYY-MM-DD HH:MM:SS)|
+|-SB|--sort-by|Sort by field (id, title, start_date, due_date, status, project, end_date) (default: due_date)|
+|-o|--order|Sort order (asc, desc) (default: asc)|
 |-f|--format|Output format: 0=Full, 1=Condensed, 2=Minimal (default: 0)|
 |-n|--notes|Display notes: 'none', 'all', or a number (e.g., '1', '2' for last N notes) (default: none)|
 |-i|--ids|Comma-separated IDs or ID ranges of tasks to list (e.g., '1,2,3-5,10')|
