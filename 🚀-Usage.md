@@ -181,11 +181,15 @@ Subcommands for workhours:
 </details>
 
 <details>
-<summary> Overviews </summary>
+<summary> Managers </summary>
 
-|Command|Description|
-|:--:|:--|
-|`projects`|List all projects.|
-|`contexts`|List all contexts.|
-|`tags`|List all tags.|
+Only one command needs to be used, and all the sub commands and flags are the same for `project`, `tag` and `context`.
+
+|Command|Sub-command|Short|Long|Description|
+|:--:|:--|:--|:--|:--|
+|`project` / `tag` / `context`|`add`|`-n`|`--name`| Add new item with unique name|
+|`project` / `tag` / `context`|`del`|`-I`|`--ids`| Comma-separated IDs or ID ranges of items to delete (e.g., '1,2,3-5,10')|
+|`project` / `tag` / `context`|`update`|`-i`|`--id`| ID of item to update (required)|
+|||`-n`|`--name`| Add new item wits unique name|
+|`project` / `tag` / `context`|`list`|||List all items|
 </details>
