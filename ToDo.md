@@ -3,8 +3,8 @@ Simple CLI app for task management
 ![image](https://github.com/user-attachments/assets/f9a96f35-2792-4a4f-9569-35ab1a7a6889)
 
 # 📢 Features
-* 🛢️ **SQLite database** as a backend - I wanted one central place for all my tasks.
-  * Easier syncing between machines and Operating systems - **portable**
+* 🛢️ **SQLite database** as a back-end - I wanted one central place for all my tasks.
+  * Easier syncing between machines and operating systems - **portable**
   * No need for archiving/moving many files - **compact**
   * With [DB Browser for SQLIte](https://sqlitebrowser.org) or other RDBMS tools like [DBeaver](https://dbeaver.io/download/) you may analyze (or further edit) all of your data
 * 🔄 **Task recurrence**
