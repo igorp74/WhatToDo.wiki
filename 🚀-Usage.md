@@ -19,6 +19,7 @@ Usage: `todo [global options] <command> [command options]`
 |-s| --start-date| Start date (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
 |-D| --due-date| Due date (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
 |-E| --end-date| End date (completion date) (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
+|-E0| --end-same-start| Set end date same as start date.|
 |-r| --recurrence| Recurrence pattern (daily, weekly, monthly, yearly, or comma-separated days of week for weekly, e.g., 'weekly:Tue,Thu')|
 |-ri| --recurrence-interval| Interval for recurrence (e.g., 2 for every 2 days) (default: 1)|
 |-c| --contexts| Comma-separated list of contexts (e.g., 'work,home')|
@@ -133,7 +134,7 @@ Usage: `todo [global options] <command> [command options]`
 |-ea|--end-after|Filter by end date after (YYYY-MM-DD HH:MM:SS)|
 |-SB|--sort-by|Sort by field (id, title, start_date, due_date, status, project, end_date) (default: due_date)|
 |-o|--order|Sort order (asc, desc) (default: asc)|
-|-f|--format|Output format: 0=Full, 1=Condensed, 2=Minimal (default: 0)|
+|-f|--format|Output format: 0=Full, 1=Condensed, 2=Minimal, 3=Minimal_Mono (default: 0)|
 |-n|--notes|Display notes: 'none', 'all', or a number (e.g., '1', '2' for last N notes) (default: none)|
 |-i|--ids|Comma-separated IDs or ID ranges of tasks to list (e.g., '1,2,3-5,10')|
 |-S|--search|Search for text in task titles, descriptions and notes (case-insensitive)|
