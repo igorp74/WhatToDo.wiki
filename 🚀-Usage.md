@@ -61,6 +61,7 @@ Usage: `todo [global options] <command> [command options]`
 |-s|--start-date|New start date (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
 |-D|--due-date|New due date (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
 |-E|--end-date|New end date (completion date) (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
+|-E0| --end-same-start| Set end date same as start date.|
 |-st|--status|New status (pending, completed, cancelled, waiting)|
 |-r|--recurrence|New recurrence pattern|
 |-ri|--recurrence-interval|New interval for recurrence|
