@@ -27,7 +27,7 @@
 > go build -o todo .
 > ```
 
-> More optimal build - for smaller binary size
+> More optimal build - for a smaller binary size
 > ```bash
 > CGO_ENABLED=0 go build -ldflags="-s -w" -o todo  
 > ```
@@ -45,7 +45,7 @@
 > go build -o todo.exe .
 > ```
 >
-> More optimal build - for the smaller binary size (this one is on Manjaro for Windows)
+> More optimal build - for a smaller binary size (this one is on Manjaro for Windows)
 > ```bash
 > GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w" -o todo.exe .
 > ```
