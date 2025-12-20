@@ -21,15 +21,33 @@
 > ```
 
 ### 3. ⚙️ Build the application
-> **Linux** environment
+#### **Linux** environment
+> Usual build
 > ```bash
 > go build -o todo .
+> ```
+
+> More optimal build - for smaller binary size
+> ```bash
+> CGO_ENABLED=0 go build -ldflags="-s -w" -o todo  
+> ```
+
+> Copy your binary to the system path
+> ```bash
 > sudo cp todo /usr/local/bin
 > ```
 
-> **Windows** environment
+
+
+#### **Windows** environment
+> Usual build
 > ```bash
 > go build -o todo.exe .
+> ```
+>
+> More optimal build - for the smaller binary size (this one is on Manjaro for Windows)
+> ```bash
+> GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-s -w" -o todo.exe .
 > ```
 >
 > After build is done, either move executable into a folder on declared path, or add your path to the environment variable:
