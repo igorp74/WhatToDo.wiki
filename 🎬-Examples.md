@@ -104,3 +104,5 @@ Want to track how many time you spend on meetings ? Then you could use recurrenc
 
 ![image](https://github.com/user-attachments/assets/b06c6e2a-52e5-4158-94e2-29772fd5a3f9)
 
+A shot video:
+[YouTube](https://www.youtube.com/watch?v=GhRzmAXkIoUl)
