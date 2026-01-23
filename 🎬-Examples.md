@@ -10,7 +10,7 @@ Now, we can start grouping tasks into projects, adding tags, which can be useful
 
 ## Display formats
 
-OK, tasks can be displayed in 3 format: 
+OK, tasks can be displayed in 3 different formats:
 
 ### Default
 
