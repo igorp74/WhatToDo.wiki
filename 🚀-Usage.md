@@ -101,6 +101,7 @@ Usage: `todo [global options] <command> [command options]`
 |`-n`|`--id`|Permanent database ID of the note to update (as shown in 'list' command) (required)|
 |`-d`|`--description`|New description for the note|
 |`-ts`|`--timestamp`|New timestamp for the note (YYYY-MM-DD HH:MM:SS orYYYY-MM-DD). Use empty string with flag to set current time.|
+|`-ti`|`--task-id`|Move note to a different task by specifying the new task ID|
 
 `delete-note`   Delete one or more notes by ID.
 
@@ -110,6 +111,13 @@ Usage: `todo [global options] <command> [command options]`
 |`-a`|`--all`|Delete all notes|
 |`-ti`|`--task-id`|ID of the task whose notes should be deleted|
 |`-ai`|`--all-for-task`|Delete all notes associated with the specified task ID|
+
+`move-notes`   Move one or more notes to a different task.
+
+|Short|Long|Description|
+|:--:|:--|:--| 
+|`-I`|`--ids`| Comma-separated IDs or ID ranges of notes to move (e.g., '1,2,3-5,10') (required)|
+|`-t`|`--to-task`|Target task ID to move the notes to (required)|
 
 </details>
 
