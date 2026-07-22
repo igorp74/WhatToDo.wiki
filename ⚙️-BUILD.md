@@ -5,14 +5,14 @@
 > Open terminal app in the folder where you will download the code (Downloads) and type:
 > 
 > ```bash
-> git clone https://github.com/igorp74/ToDo.git
+> git clone https://github.com/igorp74/WhatToDo.git
 > cd ToDo
 > ```
    
 ### 2. 📦 Install dependencies
 > Make sure Go is installed on your machine, then initialize app 
 > ```bash
-> go mod init todo/app
+> go mod init whattodo/app
 > ```
 >
 > Now, we will add all necessary dependencies:
