@@ -6,7 +6,7 @@
 > 
 > ```bash
 > git clone https://github.com/igorp74/WhatToDo.git
-> cd ToDo
+> cd WhatToDo
 > ```
    
 ### 2. 📦 Install dependencies
